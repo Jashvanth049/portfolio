@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PJ Manikanta - Portfolio</title>
+    
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Load Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        /* Smooth scrolling for the whole page */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-900 font-sans selection:bg-blue-100">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full bg-white/90 backdrop-blur-md z-50 border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="font-bold text-xl text-blue-600 tracking-tight">
+                    PJ Manikanta
+                </div>
+            </div>
+
+            <!-- Desktop Nav -->
+            <div class="hidden md:flex space-x-6">
+                <button onclick="scrollToSection('home')" class="text-sm font-medium text-slate-600 hover:text-blue-600 transition-colors">Home</button>
+                <button onclick="scrollToSection('education')" class="text-sm font-medium text-slate-600 hover:text-blue-600 transition-colors">Education</button>
+                <button onclick="scrollToSection('experience')" class="text-sm font-medium text-slate-600 hover:text-blue-600 transition-colors">Experience</button>
+                <button onclick="scrollToSection('projects')" class="text-sm font-medium text-slate-600 hover:text-blue-600 transition-colors">Projects</button>
+                <button onclick="scrollToSection('skills')" class="text-sm font-medium text-slate-600 hover:text-blue-600 transition-colors">Skills</button>
+                <button onclick="scrollToSection('contact')" class="text-sm font-medium text-slate-600 hover:text-blue-600 transition-colors">Contact</button>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden p-2" onclick="toggleMenu()">
+                <i data-lucide="menu" id="menu-icon"></i>
+                <i data-lucide="x" id="close-icon" class="hidden"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Nav -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-6 py-4 space-y-4">
+            <button onclick="scrollToSection('home')" class="block w-full text-left py-2 text-slate-600 font-medium">Home</button>
+            <button onclick="scrollToSection('education')" class="block w-full text-left py-2 text-slate-600 font-medium">Education</button>
+            <button onclick="scrollToSection('experience')" class="block w-full text-left py-2 text-slate-600 font-medium">Experience</button>
+            <button onclick="scrollToSection('projects')" class="block w-full text-left py-2 text-slate-600 font-medium">Projects</button>
+            <button onclick="scrollToSection('skills')" class="block w-full text-left py-2 text-slate-600 font-medium">Skills</button>
+            <button onclick="scrollToSection('contact')" class="block w-full text-left py-2 text-slate-600 font-medium">Contact</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-40 pb-24 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="inline-flex items-center space-x-2 bg-blue-50 text-blue-700 px-4 py-2 rounded-full mb-8">
+                <i data-lucide="target" class="w-4 h-4"></i>
+                <span class="text-sm font-semibold uppercase tracking-wider">Software Development Engineer</span>
+            </div>
+            <h1 class="text-5xl md:text-7xl font-extrabold text-slate-900 mb-8 leading-tight">
+                Hi, I'm <br/><span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600">Pendli Jashvanth Manikanta</span>
+            </h1>
+            <p class="text-lg md:text-xl text-slate-600 mb-12 max-w-2xl mx-auto leading-relaxed">
+                A passionate developer dedicated to creating meaningful digital solutions that simplify lives and empower communities through technology. Currently an engineer-in-the-making at Manav Rachna University.
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <button onclick="scrollToSection('projects')" class="px-10 py-4 bg-blue-600 text-white rounded-xl font-semibold hover:bg-blue-700 transition-all shadow-lg shadow-blue-200">
+                    View My Projects
+                </button>
+                <button onclick="scrollToSection('contact')" class="px-10 py-4 bg-white text-slate-700 border border-slate-200 rounded-xl font-semibold hover:border-blue-600 hover:text-blue-600 transition-all">
+                    Contact Me
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="py-24 bg-white">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="flex items-center space-x-3 mb-12">
+                <i data-lucide="book-open" class="text-blue-600 w-8 h-8"></i>
+                <h2 class="text-3xl font-bold">Education</h2>
+            </div>
+            <div class="grid grid-cols-1 gap-8">
+                <!-- Edu Item 1 -->
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-100 transition-all hover:border-blue-200">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between mb-4 gap-2">
+                        <h3 class="text-xl font-bold text-slate-800">B.Tech in Computer Science & Engineering</h3>
+                        <span class="bg-blue-100 text-blue-700 px-4 py-1 rounded-full text-sm font-bold w-fit">2024 - 2028 (Ongoing)</span>
+                    </div>
+                    <p class="text-blue-600 font-semibold mb-3">Manav Rachna University</p>
+                    <p class="text-slate-600 leading-relaxed">Currently pursuing a Bachelor's degree with a focus on Software Engineering and Artificial Intelligence. Actively engaging in technical workshops and innovation projects.</p>
+                </div>
+                <!-- Edu Item 2 -->
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-100 transition-all hover:border-blue-200">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between mb-4 gap-2">
+                        <h3 class="text-xl font-bold text-slate-800">High School (Intermediate)</h3>
+                        <span class="bg-blue-100 text-blue-700 px-4 py-1 rounded-full text-sm font-bold w-fit">93.4%</span>
+                    </div>
+                    <p class="text-blue-600 font-semibold mb-3">Sri Chaitanya I-school</p>
+                    <p class="text-slate-600 leading-relaxed">Focused on Mathematics, Physics, and Chemistry. Developed a strong foundation in analytical thinking and technical problem-solving.</p>
+                </div>
+                <!-- Edu Item 3 -->
+                <div class="p-8 rounded-2xl bg-slate-50 border border-slate-100 transition-all hover:border-blue-200">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between mb-4 gap-2">
+                        <h3 class="text-xl font-bold text-slate-800">Schooling (10th)</h3>
+                        <span class="bg-blue-100 text-blue-700 px-4 py-1 rounded-full text-sm font-bold w-fit">92%</span>
+                    </div>
+                    <p class="text-blue-600 font-semibold mb-3">Sri Chaitanya I-school</p>
+                    <p class="text-slate-600 leading-relaxed">Excelled in core subjects with a focus on science and logic-based foundations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-24 bg-slate-50">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="flex items-center space-x-3 mb-12">
+                <i data-lucide="briefcase" class="text-blue-600 w-8 h-8"></i>
+                <h2 class="text-3xl font-bold">Work Experience</h2>
+            </div>
+            <div class="space-y-8">
+                <!-- Exp Item -->
+                <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-sm transition-all hover:shadow-md">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between mb-6 gap-4">
+                        <div class="flex items-center space-x-4">
+                            <div class="p-3 bg-slate-50 rounded-2xl">
+                                <i data-lucide="heart" class="text-red-500 w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-slate-900">Social Intern</h3>
+                                <p class="text-blue-600 font-bold">Helping Hands NGO</p>
+                            </div>
+                        </div>
+                        <div class="bg-slate-100 text-slate-600 px-4 py-1.5 rounded-full text-sm font-semibold w-fit">
+                            Internship
+                        </div>
+                    </div>
+                    <ul class="grid md:grid-cols-2 gap-4">
+                        <li class="flex items-start text-slate-600 text-sm">
+                            <i data-lucide="chevron-right" class="w-4 h-4 text-blue-500 mr-2 flex-shrink-0 mt-0.5"></i>
+                            <span>Actively participated in community outreach programs and awareness campaigns.</span>
+                        </li>
+                        <li class="flex items-start text-slate-600 text-sm">
+                            <i data-lucide="chevron-right" class="w-4 h-4 text-blue-500 mr-2 flex-shrink-0 mt-0.5"></i>
+                            <span>Collaborated with team members to organize and manage local donation drives.</span>
+                        </li>
+                        <li class="flex items-start text-slate-600 text-sm">
+                            <i data-lucide="chevron-right" class="w-4 h-4 text-blue-500 mr-2 flex-shrink-0 mt-0.5"></i>
+                            <span>Contributed to social welfare initiatives focused on providing support to underprivileged communities.</span>
+                        </li>
+                        <li class="flex items-start text-slate-600 text-sm">
+                            <i data-lucide="chevron-right" class="w-4 h-4 text-blue-500 mr-2 flex-shrink-0 mt-0.5"></i>
+                            <span>Developed strong communication and leadership skills through grassroots engagement.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-24 px-6 bg-white">
+        <div class="max-w-5xl mx-auto">
+            <div class="flex items-center space-x-3 mb-12">
+                <i data-lucide="code" class="text-blue-600 w-8 h-8"></i>
+                <h2 class="text-3xl font-bold">Featured Projects</h2>
+            </div>
+            
+            <div class="grid gap-12">
+                <!-- Project 1 -->
+                <div class="flex flex-col md:flex-row bg-slate-50 rounded-3xl overflow-hidden border border-slate-100 hover:shadow-xl transition-all duration-300">
+                    <div class="md:w-1/3 bg-white flex items-center justify-center p-12 border-b md:border-b-0 md:border-r border-slate-100">
+                        <div class="text-center">
+                            <div class="bg-slate-50 p-6 rounded-2xl shadow-sm inline-block mb-4">
+                                <i data-lucide="cpu" class="w-8 h-8 text-blue-500"></i>
+                            </div>
+                            <div class="text-xs font-bold text-blue-600 uppercase tracking-widest">Python | OpenCV | MediaPipe</div>
+                        </div>
+                    </div>
+                    <div class="md:w-2/3 p-8 md:p-12">
+                        <h3 class="text-2xl font-bold mb-4">Eye Mouse Controller</h3>
+                        <p class="text-slate-600 mb-6 text-lg">An innovative accessibility tool that allows users to control their computer cursor using only eye movements and facial gestures.</p>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-start text-slate-600 text-sm">
+                                <i data-lucide="chevron-right" class="w-4 h-4 text-blue-500 mr-2 flex-shrink-0 mt-0.5"></i>
+                                <span>Implemented real-time eye tracking using MediaPipe's Face Mesh.</span>
+                            </li>
+                            <li class="flex items-start text-slate-600 text-sm">
+                                <i data-lucide="chevron-right" class="w-4 h-4 text-blue-500 mr-2 flex-shrink-0 mt-0.5"></i>
+                                <span>Created custom gesture recognition for clicking actions.</span>
+                            </li>
+                            <li class="flex items-start text-slate-600 text-sm">
+                                <i data-lucide="chevron-right" class="w-4 h-4 text-blue-500 mr-2 flex-shrink-0 mt-0.5"></i>
+                                <span>Optimized for low-latency performance on standard webcams.</span>
+                            </li>
+                            <li class="flex items-start text-slate-600 text-sm">
+                                <i data-lucide="chevron-right" class="w-4 h-4 text-blue-500 mr-2 flex-shrink-0 mt-0.5"></i>
+                                <span>Focused on hands-free interfaces for users with motor impairments.</span>
+                            </li>
+                        </ul>
+                        <button class="flex items-center space-x-2 text-blue-600 font-bold hover:text-blue-700 transition-colors">
+                            <span>View Project</span>
+                            <i data-lucide="external-link" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="flex flex-col md:flex-row bg-slate-50 rounded-3xl overflow-hidden border border-slate-100 hover:shadow-xl transition-all duration-300">
+                    <div class="md:w-1/3 bg-white flex items-center justify-center p-12 border-b md:border-b-0 md:border-r border-slate-100">
+                        <div class="text-center">
+                            <div class="bg-slate-50 p-6 rounded-2xl shadow-sm inline-block mb-4">
+                                <i data-lucide="globe" class="w-8 h-8 text-green-500"></i>
+                            </div>
+                            <div class="text-xs font-bold text-blue-600 uppercase tracking-widest">React | Firebase | Google Maps API</div>
+                        </div>
+                    </div>
+                    <div class="md:w-2/3 p-8 md:p-12">
+                        <h3 class="text-2xl font-bold mb-4">Leftover Food Sharing App</h3>
+                        <p class="text-slate-600 mb-6 text-lg">A community platform designed to reduce food waste by connecting restaurants and individuals with local NGOs.</p>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-start text-slate-600 text-sm">
+                                <i data-lucide="chevron-right" class="w-4 h-4 text-blue-500 mr-2 flex-shrink-0 mt-0.5"></i>
+                                <span>Developed a real-time notification system for food availability.</span>
+                            </li>
+                            <li class="flex items-start text-slate-600 text-sm">
+                                <i data-lucide="chevron-right" class="w-4 h-4 text-blue-500 mr-2 flex-shrink-0 mt-0.5"></i>
+                                <span>Integrated Google Maps for locating nearby donation centers.</span>
+                            </li>
+                            <li class="flex items-start text-slate-600 text-sm">
+                                <i data-lucide="chevron-right" class="w-4 h-4 text-blue-500 mr-2 flex-shrink-0 mt-0.5"></i>
+                                <span>Implemented secure user authentication via Firebase.</span>
+                            </li>
+                            <li class="flex items-start text-slate-600 text-sm">
+                                <i data-lucide="chevron-right" class="w-4 h-4 text-blue-500 mr-2 flex-shrink-0 mt-0.5"></i>
+                                <span>Streamlined the donation process for restaurants and volunteers.</span>
+                            </li>
+                        </ul>
+                        <button class="flex items-center space-x-2 text-blue-600 font-bold hover:text-blue-700 transition-colors">
+                            <span>View Project</span>
+                            <i data-lucide="external-link" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="flex flex-col md:flex-row bg-slate-50 rounded-3xl overflow-hidden border border-slate-100 hover:shadow-xl transition-all duration-300">
+                    <div class="md:w-1/3 bg-white flex items-center justify-center p-12 border-b md:border-b-0 md:border-r border-slate-100">
+                        <div class="text-center">
+                            <div class="bg-slate-50 p-6 rounded-2xl shadow-sm inline-block mb-4">
+                                <i data-lucide="camera" class="w-8 h-8 text-purple-500"></i>
+                            </div>
+                            <div class="text-xs font-bold text-blue-600 uppercase tracking-widest">HTML/CSS | JavaScript | Client Project</div>
+                        </div>
+                    </div>
+                    <div class="md:w-2/3 p-8 md:p-12">
+                        <h3 class="text-2xl font-bold mb-4">Photography Learning Platform</h3>
+                        <p class="text-slate-600 mb-6 text-lg">A customized website built for a professional photographer to host online courses and showcase their portfolio.</p>
+                        <ul class="space-y-3 mb-8">
+                            <li class="flex items-start text-slate-600 text-sm">
+                                <i data-lucide="chevron-right" class="w-4 h-4 text-blue-500 mr-2 flex-shrink-0 mt-0.5"></i>
+                                <span>Designed a high-performance image gallery for visual portfolios.</span>
+                            </li>
+                            <li class="flex items-start text-slate-600 text-sm">
+                                <i data-lucide="chevron-right" class="w-4 h-4 text-blue-500 mr-2 flex-shrink-0 mt-0.5"></i>
+                                <span>Built a structured curriculum layout for step-by-step lessons.</span>
+                            </li>
+                            <li class="flex items-start text-slate-600 text-sm">
+                                <i data-lucide="chevron-right" class="w-4 h-4 text-blue-500 mr-2 flex-shrink-0 mt-0.5"></i>
+                                <span>Integrated a seamless booking system for sessions.</span>
+                            </li>
+                            <li class="flex items-start text-slate-600 text-sm">
+                                <i data-lucide="chevron-right" class="w-4 h-4 text-blue-500 mr-2 flex-shrink-0 mt-0.5"></i>
+                                <span>Ensured 100% mobile responsiveness for on-the-go learning.</span>
+                            </li>
+                        </ul>
+                        <button class="flex items-center space-x-2 text-blue-600 font-bold hover:text-blue-700 transition-colors">
+                            <span>View Project</span>
+                            <i data-lucide="external-link" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-24 bg-slate-900 text-white">
+        <div class="max-w-5xl mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-12 text-center">Technical Skills</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Programming -->
+                <div class="bg-slate-800/50 p-8 rounded-2xl border border-slate-700">
+                    <h3 class="text-blue-400 font-bold mb-6 uppercase tracking-wider text-sm">Programming</h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="px-4 py-2 bg-slate-700 rounded-lg text-slate-200 text-sm">Python</span>
+                        <span class="px-4 py-2 bg-slate-700 rounded-lg text-slate-200 text-sm">JavaScript</span>
+                        <span class="px-4 py-2 bg-slate-700 rounded-lg text-slate-200 text-sm">Java</span>
+                        <span class="px-4 py-2 bg-slate-700 rounded-lg text-slate-200 text-sm">C++</span>
+                    </div>
+                </div>
+                <!-- Web Development -->
+                <div class="bg-slate-800/50 p-8 rounded-2xl border border-slate-700">
+                    <h3 class="text-blue-400 font-bold mb-6 uppercase tracking-wider text-sm">Web Development</h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="px-4 py-2 bg-slate-700 rounded-lg text-slate-200 text-sm">React.js</span>
+                        <span class="px-4 py-2 bg-slate-700 rounded-lg text-slate-200 text-sm">Tailwind CSS</span>
+                        <span class="px-4 py-2 bg-slate-700 rounded-lg text-slate-200 text-sm">HTML5</span>
+                        <span class="px-4 py-2 bg-slate-700 rounded-lg text-slate-200 text-sm">CSS3</span>
+                    </div>
+                </div>
+                <!-- Tools & Tech -->
+                <div class="bg-slate-800/50 p-8 rounded-2xl border border-slate-700">
+                    <h3 class="text-blue-400 font-bold mb-6 uppercase tracking-wider text-sm">Tools & Tech</h3>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="px-4 py-2 bg-slate-700 rounded-lg text-slate-200 text-sm">Git</span>
+                        <span class="px-4 py-2 bg-slate-700 rounded-lg text-slate-200 text-sm">VS Code</span>
+                        <span class="px-4 py-2 bg-slate-700 rounded-lg text-slate-200 text-sm">OpenCV</span>
+                        <span class="px-4 py-2 bg-slate-700 rounded-lg text-slate-200 text-sm">Firebase</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-6">Get In Touch</h2>
+            <p class="text-slate-600 mb-12 text-lg max-w-2xl mx-auto">
+                I am always open to discussing new projects, creative ideas, or opportunities to be part of your vision.
+            </p>
+            
+            <div class="flex flex-wrap justify-center gap-6">
+                <a href="mailto:jashvath049@gmail.com" class="flex items-center space-x-3 px-6 py-4 bg-white border border-slate-200 rounded-2xl hover:border-blue-600 hover:text-blue-600 transition-all shadow-sm">
+                    <i data-lucide="mail" class="text-blue-600"></i>
+                    <span class="font-semibold">Email</span>
+                </a>
+                <a href="#" class="flex items-center space-x-3 px-6 py-4 bg-white border border-slate-200 rounded-2xl hover:border-blue-600 hover:text-blue-600 transition-all shadow-sm">
+                    <i data-lucide="linkedin" class="text-blue-600"></i>
+                    <span class="font-semibold">LinkedIn</span>
+                </a>
+                <a href="#" class="flex items-center space-x-3 px-6 py-4 bg-white border border-slate-200 rounded-2xl hover:border-blue-600 hover:text-blue-600 transition-all shadow-sm">
+                    <i data-lucide="github" class="text-blue-600"></i>
+                    <span class="font-semibold">GitHub</span>
+                </a>
+            </div>
+
+            <div class="mt-20 pt-10 border-t border-slate-200 text-slate-400 text-sm" id="year-text">
+                <!-- Year will be populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- JavaScript for interactivity -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Set current year in footer
+        document.getElementById('year-text').innerHTML = `&copy; ${new Date().getFullYear()} Pendli Jashvanth Manikanta.`;
+
+        // Mobile Menu Toggle Logic
+        let isMenuOpen = false;
+        
+        function toggleMenu(forceClose = false) {
+            const menu = document.getElementById('mobile-menu');
+            const menuIcon = document.getElementById('menu-icon');
+            const closeIcon = document.getElementById('close-icon');
+
+            if (forceClose) {
+                isMenuOpen = false;
+            } else {
+                isMenuOpen = !isMenuOpen;
+            }
+
+            if (isMenuOpen) {
+                menu.classList.remove('hidden');
+                menuIcon.classList.add('hidden');
+                closeIcon.classList.remove('hidden');
+            } else {
+                menu.classList.add('hidden');
+                menuIcon.classList.remove('hidden');
+                closeIcon.classList.add('hidden');
+            }
+        }
+
+        // Smooth Scroll Logic
+        function scrollToSection(id) {
+            const element = document.getElementById(id);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth' });
+            }
+            toggleMenu(true); // Close mobile menu after clicking a link
+        }
+    </script>
+</body>
+</html>
